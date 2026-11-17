@@ -1,0 +1,23 @@
+{
+ "version": 1,
+ "built_from": "DecideBench v1, tier S",
+ "domains": {
+  "vehicles": {
+   "source": "NHTSA complaints received 2020-2024 (public domain)",
+   "shipped": true,
+   "items": 5968
+  },
+  "movies": {
+   "source": "Rotten Tomatoes reviews behind SemBench's Movie scenario",
+   "shipped": false,
+   "items": 9800,
+   "fetch": "decide-sql data fetch movies"
+  },
+  "products": {
+   "source": "Amazon Reviews 2023, Electronics (McAuley Lab)",
+   "shipped": false,
+   "items": 9460,
+   "fetch": "decide-sql data fetch products"
+  }
+ }
+}

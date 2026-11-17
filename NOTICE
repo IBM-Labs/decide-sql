@@ -1,0 +1,26 @@
+DecideSQL
+Copyright 2026 IBM Corp.
+
+Licensed under the Apache License, Version 2.0 (LICENSE).
+
+This repository includes third-party software, in src/decide_sql/demo/static/:
+
+  Carbon Design System: a compiled subset of @carbon/styles 1.119.0 (vendor/carbon.css)
+  and icons from @carbon/icons 11.92.0 (icons.js).
+  Copyright 2015 IBM Corp. Apache License 2.0 (vendor/licenses/carbon-LICENSE.txt).
+
+  IBM Plex Sans 1.1.0 and IBM Plex Mono 2.5.0, Latin-1 subsets (vendor/fonts/).
+  Copyright 2017 IBM Corp., with Reserved Font Name "Plex".
+  SIL Open Font License 1.1 (vendor/licenses/plex-LICENSE.txt).
+
+  QR Code Generator for JavaScript 2.0.4 (vendor/qrcode.mjs).
+  Copyright (c) 2009 Kazuhiko Arase. MIT License (vendor/licenses/qrcode-LICENSE.txt).
+
+Data. The bundle in data/ holds NHTSA consumer complaints, which NHTSA publishes as
+public data, and, for the Movies and Products datasets, item identifiers, text hashes,
+recorded model decisions and labels only, never source text. The source texts of those
+two datasets are downloaded from their publishers by `decide-sql data fetch` and keep their
+own terms. docs/datasets.md lists every source, its terms and how to cite it.
+
+Models. Decision models and the laptop decider's model are downloaded at run time and
+keep their own licenses (docs/datasets.md, docs/deciders.md).

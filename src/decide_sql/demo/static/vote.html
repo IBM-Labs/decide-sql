@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who is right? · DecideSQL</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/vendor/carbon.css">
+<link rel="stylesheet" href="/static/app.css">
+<style>
+  body { overflow: auto; display: block; }
+  .wrap { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 2rem; }
+  .bar { display: flex; align-items: center; gap: .625rem; height: 3rem; padding: 0 1rem; }
+  .bar b { font-weight: 600; } .bar span { color: #a8a8a8; font-size: .8125rem; }
+  h1 { font-size: 1.5rem; font-weight: 400; margin: .5rem 0 .25rem; }
+  .intro { color: var(--cds-text-secondary); margin: 0 0 1rem; }
+  .card { background: var(--cds-layer-01); border: 1px solid var(--cds-border-subtle-01); padding: 1rem; }
+  .game-btns .cds--btn { min-height: 3rem; }
+  .game-text { max-height: none; font-size: 1rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="cds--g100 bar"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#0f62fe"/><path d="M9 8h7a8 8 0 0 1 0 16H9z" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M13.5 16h5" stroke="#fff" stroke-width="2.6"/></svg><b>DecideSQL</b><span>Who is right?</span></div>
+<div class="wrap">
+  <h1>Who is right?</h1>
+  <p class="intro">A text and a yes/no question. The data's own label and two readers of the text disagree on it. Read it and decide; then see who agrees with you.</p>
+  <div class="card" id="card"><div class="empty">Loading…</div></div>
+</div>
+<script type="module">
+import { icon } from "/static/icons.js";
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const domain = new URLSearchParams(location.search).get("domain") || "vehicles";
+let g;
+async function post(p, b) {
+  const r = await fetch(p, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) });
+  const d = await r.json();
+  if (d.error) throw new Error(d.error);
+  return d;
+}
+async function next() {
+  try { g = await post("/api/game/next", { domain }); } catch (e) { $("#card").innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
+  $("#card").innerHTML = `<div class="game-q">${esc(g.question)}</div><div class="game-text">${esc(g.text)}</div>
+    <div class="game-btns"><button class="cds--btn cds--btn--secondary" data-v="yes">Yes</button><button class="cds--btn cds--btn--secondary" data-v="no">No</button><button class="cds--btn cds--btn--tertiary" data-v="unsure">Can't tell</button></div><div id="rv"></div>`;
+  document.querySelectorAll(".game-btns button").forEach((b) => (b.onclick = () => vote(b.dataset.v)));
+}
+async function vote(v) {
+  const r = await post("/api/game/vote", { domain, pos: g.pos, atom: g.atom, vote: v, voter: "phone" });
+  const t = r.refs.text || {};
+  document.querySelector(".game-btns").remove();
+  const k = (v, l) => `<div class="kpi"><span class="v">${v}</span><span class="l">${l}</span></div>`;
+  $("#rv").innerHTML = `<div class="reveal"><div class="r"><span>You</span><b>${v === "unsure" ? "can't tell" : v}</b></div><div class="r"><span>The data's own label</span><b>${r.refs.data ? "yes" : "no"}</b></div>
+    <div class="r"><span>Readers of the text</span><b style="color:var(--purple-70)">${esc((t.readers || []).join(" / "))}</b></div>
+    ${t.reasons && t.reasons.length ? `<div class="why">“${esc(t.reasons[0].replace(/^"|"$/g, ""))}”</div>` : ""}
+    <div class="r"><span>pplx-decider</span><b>${r.pplx.p == null ? "–" : "p " + r.pplx.p.toFixed(2)}</b></div></div>
+    <div class="tally">${k(r.tally.with_text, "sided with the text")}${k(r.tally.with_data, "sided with the data")}${k(r.tally.cant_tell, "could not tell")}</div>
+    <button class="cds--btn cds--btn--primary" style="margin-top:1rem;width:100%;max-width:none" id="nx">Next text ${icon("arrow--right", 16, "cds--btn__icon")}</button>`;
+  $("#nx").onclick = next;
+}
+next();
+</script>
+</body>
+</html>

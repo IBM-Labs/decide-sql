@@ -1,0 +1,337 @@
+{
+ "pplx-decider": {
+  "family": "decision model",
+  "label": "pplx-decider",
+  "model": "pplx-decider-v1.2",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 71.47541650708541,
+    "out_tokens": 0.0,
+    "ms_per_call": 184.962
+   },
+   "movies": {
+    "in_tokens": 91.89173469387757,
+    "out_tokens": 0.0,
+    "ms_per_call": 61.373
+   },
+   "products": {
+    "in_tokens": 94.2093023255814,
+    "out_tokens": 0.0,
+    "ms_per_call": 108.932
+   }
+  },
+  "live": true,
+  "params": "26B",
+  "usd_per_m_in": 0.02
+ },
+ "pplx-flash": {
+  "family": "decision model",
+  "label": "pplx-flash",
+  "model": "pplx-decider-flash-v1.2",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 71.47541650708541,
+    "out_tokens": 0.0,
+    "ms_per_call": 40.735
+   },
+   "movies": {
+    "in_tokens": 91.89173469387757,
+    "out_tokens": 0.0,
+    "ms_per_call": 14.672
+   },
+   "products": {
+    "in_tokens": 94.2093023255814,
+    "out_tokens": 0.0,
+    "ms_per_call": 24.561
+   }
+  },
+  "live": true,
+  "params": "4.5B"
+ },
+ "elephant-1": {
+  "family": "decision model",
+  "label": "elephant-1",
+  "model": "elephant-1",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 261.61362983531217,
+    "out_tokens": 0.0,
+    "ms_per_call": null
+   },
+   "movies": {
+    "in_tokens": 159.78336734693875,
+    "out_tokens": 0.0,
+    "ms_per_call": null
+   },
+   "products": {
+    "in_tokens": 208.2945736434108,
+    "out_tokens": 0.0,
+    "ms_per_call": null
+   }
+  },
+  "live": true,
+  "params": "9B"
+ },
+ "llama-3.1-405b-token": {
+  "family": "open LLM",
+  "label": "Llama 3.1 405B (token probabilities)",
+  "model": "llama-3.1-405b-instruct-fp8",
+  "variant": "logprob",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 219.2890415549598,
+    "out_tokens": 2.2697721179624666,
+    "ms_per_call": 2015.5
+   },
+   "movies": {
+    "in_tokens": 106.65255102040815,
+    "out_tokens": 2.013061224489796,
+    "ms_per_call": 1371.0
+   },
+   "products": {
+    "in_tokens": 164.1401691331924,
+    "out_tokens": 2.0562367864693445,
+    "ms_per_call": 1058.0
+   }
+  }
+ },
+ "mistral-large-3": {
+  "family": "open LLM",
+  "label": "Mistral Large 3",
+  "model": "mistral-large-3-675b-2512-fp4",
+  "variant": "zero",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 242.95810991957103,
+    "out_tokens": 14.065055294906166,
+    "ms_per_call": 2041.0
+   },
+   "movies": {
+    "in_tokens": 114.5182995208482,
+    "out_tokens": 14.015699867468651,
+    "ms_per_call": 1857.0
+   },
+   "products": {
+    "in_tokens": 172.55264270613108,
+    "out_tokens": 14.003699788583509,
+    "ms_per_call": 1835.0
+   }
+  }
+ },
+ "mistral-large-3-8shot": {
+  "family": "open LLM",
+  "label": "Mistral Large 3 (8 examples)",
+  "model": "mistral-large-3-675b-2512-fp4",
+  "variant": "few",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 2006.2081099195711,
+    "out_tokens": 14.050645107238608,
+    "ms_per_call": 2290.0
+   },
+   "movies": {
+    "in_tokens": 680.5173469387755,
+    "out_tokens": 15.057857142857143,
+    "ms_per_call": 1922.0
+   },
+   "products": {
+    "in_tokens": 1019.5526427061312,
+    "out_tokens": 14.150739957716702,
+    "ms_per_call": 1868.0
+   }
+  }
+ },
+ "mistral-large-3-token": {
+  "family": "open LLM",
+  "label": "Mistral Large 3 (token probabilities)",
+  "model": "mistral-large-3-675b-2512-fp4",
+  "variant": "logprob",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 206.95810991957103,
+    "out_tokens": 2.0,
+    "ms_per_call": 547.0
+   },
+   "movies": {
+    "in_tokens": 78.5173469387755,
+    "out_tokens": 2.0,
+    "ms_per_call": 488.0
+   },
+   "products": {
+    "in_tokens": null,
+    "out_tokens": null,
+    "ms_per_call": null
+   }
+  }
+ },
+ "gpt-oss-120b": {
+  "family": "open LLM",
+  "label": "gpt-oss-120b",
+  "model": "gpt-oss-120b",
+  "variant": "zero",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 288.30127345844505,
+    "out_tokens": 110.57226038873996,
+    "ms_per_call": 2092.0
+   },
+   "movies": {
+    "in_tokens": 176.01989795918368,
+    "out_tokens": 150.33581632653062,
+    "ms_per_call": 2984.5
+   },
+   "products": {
+    "in_tokens": 232.87410147991545,
+    "out_tokens": 131.73763213530654,
+    "ms_per_call": 1542.0
+   }
+  }
+ },
+ "gpt-oss-120b-8shot": {
+  "family": "open LLM",
+  "label": "gpt-oss-120b (8 examples)",
+  "model": "gpt-oss-120b",
+  "variant": "few",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 1822.301273458445,
+    "out_tokens": 74.843163538874,
+    "ms_per_call": 1332.0
+   },
+   "movies": {
+    "in_tokens": 747.0177768696362,
+    "out_tokens": 119.58581937065794,
+    "ms_per_call": 2283.0
+   },
+   "products": {
+    "in_tokens": 1088.8771605264549,
+    "out_tokens": 90.74998678577091,
+    "ms_per_call": 929.0
+   }
+  }
+ },
+ "llama-4-maverick": {
+  "family": "open LLM",
+  "label": "Llama 4 Maverick",
+  "model": "llama-4-maverick-17b-128e-fp8",
+  "variant": "zero",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 231.060154155496,
+    "out_tokens": 50.93829591152815,
+    "ms_per_call": 875.0
+   },
+   "movies": {
+    "in_tokens": 117.54744897959183,
+    "out_tokens": 76.01663265306122,
+    "ms_per_call": 1186.0
+   },
+   "products": {
+    "in_tokens": 174.53097251585623,
+    "out_tokens": 103.64244186046513,
+    "ms_per_call": 1296.0
+   }
+  }
+ },
+ "llama-4-maverick-8shot": {
+  "family": "open LLM",
+  "label": "Llama 4 Maverick (8 examples)",
+  "model": "llama-4-maverick-17b-128e-fp8",
+  "variant": "few",
+  "per_domain": {
+   "vehicles": {
+    "in_tokens": 1796.810154155496,
+    "out_tokens": 11.86260053619303,
+    "ms_per_call": 512.0
+   },
+   "movies": {
+    "in_tokens": 691.5474489795919,
+    "out_tokens": 11.383061224489795,
+    "ms_per_call": 523.0
+   },
+   "products": {
+    "in_tokens": 1034.0309725158563,
+    "out_tokens": 11.240644820295984,
+    "ms_per_call": 482.0
+   }
+  }
+ },
+ "gpt-4.1": {
+  "family": "hosted LLM",
+  "label": "GPT-4.1",
+  "model": "gpt-4.1",
+  "variant": "zero",
+  "vendor": "OpenAI",
+  "in_tokens": 168.35370910766395,
+  "out_tokens": 15.967890876977423,
+  "usd_per_decision": 0.00046445054523114727
+ },
+ "gpt-4.1-token": {
+  "family": "hosted LLM",
+  "label": "GPT-4.1 (token probabilities)",
+  "model": "gpt-4.1",
+  "variant": "logprob",
+  "vendor": "OpenAI",
+  "in_tokens": 168.35370910766395,
+  "out_tokens": 15.967890876977423,
+  "usd_per_decision": 0.00046445054523114727
+ },
+ "gemini-2.5-flash": {
+  "family": "hosted LLM",
+  "label": "Gemini 2.5 Flash",
+  "model": "gemini-2.5-flash",
+  "variant": "zero",
+  "vendor": "Google",
+  "in_tokens": 164.27063803763056,
+  "out_tokens": 5.987911972402985,
+  "usd_per_decision": 6.425097229787194e-05
+ },
+ "gemini-2.5-flash-token": {
+  "family": "hosted LLM",
+  "label": "Gemini 2.5 Flash (token probabilities)",
+  "model": "gemini-2.5-flash",
+  "variant": "logprob",
+  "vendor": "Google",
+  "in_tokens": 164.27063803763056,
+  "out_tokens": 5.987911972402985,
+  "usd_per_decision": 6.425097229787194e-05
+ },
+ "nli-deberta": {
+  "family": "small model",
+  "label": "DeBERTa-v3 NLI (zero-shot, laptop)",
+  "model": "MoritzLaurer/deberta-v3-large-zeroshot-v2.0",
+  "live": true
+ },
+ "nli-bart": {
+  "family": "small model",
+  "label": "BART NLI (zero-shot)",
+  "model": "facebook/bart-large-mnli",
+  "live": false
+ },
+ "gliclass": {
+  "family": "small model",
+  "label": "GLiClass (zero-shot)",
+  "model": "knowledgator/gliclass-modern-base-v3.0",
+  "live": false
+ },
+ "lr-e5": {
+  "family": "small trained model",
+  "label": "Logistic regression on e5 embeddings",
+  "recorded": false
+ },
+ "lr-minilm": {
+  "family": "small trained model",
+  "label": "Logistic regression on MiniLM embeddings",
+  "recorded": false
+ },
+ "lr-qwen3": {
+  "family": "small trained model",
+  "label": "Logistic regression on Qwen3 embeddings",
+  "recorded": false
+ },
+ "setfit-e5": {
+  "family": "small trained model",
+  "label": "SetFit (e5)",
+  "recorded": false
+ }
+}

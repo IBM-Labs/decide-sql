@@ -1,0 +1,20 @@
+{
+ "vehicles": {
+  "fire": "Answer yes if, according to this vehicle complaint, the vehicle was involved in a fire, and no otherwise.",
+  "crash": "Answer yes if, according to this vehicle complaint, the vehicle was involved in a crash, and no otherwise.",
+  "injury": "Answer yes if, according to this vehicle complaint, anyone was injured, and no otherwise.",
+  "towed": "Answer yes if, according to this vehicle complaint, the vehicle had to be towed, and no otherwise.",
+  "police": "Answer yes if, according to this vehicle complaint, the incident was reported to the police, and no otherwise.",
+  "medical": "Answer yes if, according to this vehicle complaint, anyone needed medical attention, and no otherwise.",
+  "brakes": "Answer yes if, according to this vehicle complaint, the complaint concerns the vehicle's brakes, and no otherwise.",
+  "airbags": "Answer yes if, according to this vehicle complaint, the complaint concerns the vehicle's air bags, and no otherwise.",
+  "steering": "Answer yes if, according to this vehicle complaint, the complaint concerns the vehicle's steering, and no otherwise."
+ },
+ "movies": {
+  "positive": "Answer yes if the critic's review of the movie is positive (fresh), and no otherwise."
+ },
+ "products": {
+  "positive": "Answer yes if, judging from this product review, the reviewer rated the product 4 or 5 stars, and no otherwise.",
+  "negative": "Answer yes if, judging from this product review, the reviewer rated the product 1 or 2 stars, and no otherwise."
+ }
+}

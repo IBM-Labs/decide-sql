@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DecideSQL</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/vendor/carbon.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="cds--header cds--g100 app-header" aria-label="DecideSQL">
+  <a class="cds--header__name" href="/" title="DecideSQL">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#0f62fe"/>
+      <path d="M9 8h7a8 8 0 0 1 0 16H9z" fill="none" stroke="#fff" stroke-width="2.6"/>
+      <path d="M13.5 16h5" stroke="#fff" stroke-width="2.6"/></svg>
+    <span class="brand-name">DecideSQL</span><span class="brand-tag">Semantic SQL that knows how sure it is</span>
+  </a>
+  <nav class="cds--header__nav" aria-label="Scenarios">
+    <ul class="cds--header__menu-bar" id="nav">
+      <li><a class="cds--header__menu-item cds--header__menu-item--current" data-panel="ask" tabindex="0" aria-current="page">
+        <span class="stepno">1</span><span>Ask</span></a></li>
+      <li><a class="cds--header__menu-item" data-panel="calib" tabindex="0">
+        <span class="stepno">2</span><span>Your own predicate</span></a></li>
+      <li><a class="cds--header__menu-item" data-panel="who" tabindex="0">
+        <span class="stepno">3</span><span>Who decides?</span></a></li>
+      <li><a class="cds--header__menu-item" data-panel="plan" tabindex="0">
+        <span class="stepno">4</span><span>Label where it matters</span></a></li>
+    </ul>
+  </nav>
+  <div class="cds--header__global">
+    <button class="header-btn" id="live-btn" type="button" title="Live deciders"><span class="live-dot pending"></span><span id="live-label">Live deciders</span></button>
+    <button class="header-btn tour" id="tour-btn" type="button" title="Play the guided tour"><span data-icon="play"></span>Tour</button>
+    <button class="header-btn help" id="help-btn" type="button" title="How to use this demo" aria-label="Help"><span data-icon="help" data-size="20"></span></button>
+  </div>
+</header>
+
+<div class="context-bar" id="context">
+  <div class="cds--form-item"><div class="cds--select">
+    <label for="domain" class="cds--label">Dataset</label>
+    <div class="cds--select-input__wrapper"><select id="domain" class="cds--select-input cds--select-input--sm"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+  </div></div>
+  <div class="cds--form-item"><div class="cds--select">
+    <label for="decider" class="cds--label">Decider</label>
+    <div class="cds--select-input__wrapper"><select id="decider" class="cds--select-input cds--select-input--sm"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+  </div></div>
+  <div class="cds--form-item"><div class="cds--select">
+    <label for="labels" class="cds--label">Calibration labels</label>
+    <div class="cds--select-input__wrapper"><select id="labels" class="cds--select-input cds--select-input--sm"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+  </div></div>
+  <div class="cds--form-item"><div class="cds--select">
+    <label for="reference" class="cds--label">Reference <span class="lab-more">(what counts as right)</span></label>
+    <div class="cds--select-input__wrapper"><select id="reference" class="cds--select-input cds--select-input--sm"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+  </div></div>
+  <div class="about" id="about"></div>
+</div>
+
+<main class="workspace">
+  <!-- 1. Ask -->
+  <section id="panel-ask" class="panel active" aria-label="Ask">
+    <div class="panel-head">
+      <h1>Ask</h1>
+      <p>Every predicate is a calibrated probability, and every answer carries its own. Explain a query, run it, then click an answer to see why it is one.</p>
+    </div>
+    <div class="cols">
+      <div class="col-main">
+        <div class="tile query-card">
+          <div class="toolbar">
+            <div class="cds--form-item grow"><div class="cds--select">
+              <label for="example" class="cds--label">Example query</label>
+              <div class="cds--select-input__wrapper"><select id="example" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+            </div></div>
+            <button id="explain" class="cds--btn cds--btn--tertiary cds--btn--md" type="button">Explain<span data-icon="view" data-class="cds--btn__icon"></span></button>
+            <button id="run" class="cds--btn cds--btn--primary cds--btn--md" type="button">Run query<span data-icon="play--filled--alt" data-class="cds--btn__icon"></span></button>
+          </div>
+          <div class="editor" id="editor">
+            <pre class="hl" aria-hidden="true"><code id="sql-hl"></code></pre>
+            <textarea id="sql" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="SQL query"></textarea>
+          </div>
+          <div class="editor-foot helper"><span><code>decide(text, 'phrase')</code> is P(yes) for any phrase; <code>p_any</code>, <code>p_none</code>, <code>p_count</code> and <code>p_var</code> combine decisions into answers.</span><span><kbd id="kbd-mod">Ctrl</kbd> <kbd>Enter</kbd> runs</span></div>
+        </div>
+        <div id="ask-notice" class="notes"></div>
+        <div class="results-top">
+          <div class="results-left">
+            <div id="explain-card" class="tile explain hidden"></div>
+            <div id="progress" class="tile progress-tile hidden"></div>
+            <div id="ask-summary"></div>
+          </div>
+          <div id="ask-thresh"></div>
+        </div>
+        <div class="table-wrap" id="ask-table"></div>
+      </div>
+      <aside class="col-side" id="lineage" aria-label="Lineage"></aside>
+    </div>
+  </section>
+
+  <!-- 2. Your own predicate -->
+  <section id="panel-calib" class="panel" aria-label="Your own predicate">
+    <div class="panel-head">
+      <h1>Your own predicate</h1>
+      <p>Any phrase is a predicate: decide it live in Ask, then label a few texts here to calibrate it. The answers change with no model call.</p>
+      <button id="calib-live" class="cds--btn cds--btn--ghost cds--btn--sm" type="button">Try a phrase in Ask<span data-icon="arrow--right" data-class="cds--btn__icon"></span></button>
+    </div>
+    <div class="toolbar">
+      <div class="cds--form-item"><div class="cds--select">
+        <label for="calib-atom" class="cds--label">Predicate</label>
+        <div class="cds--select-input__wrapper"><select id="calib-atom" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <div class="cds--form-item grow"><div class="cds--select">
+        <label for="calib-query" class="cds--label">Show the effect on</label>
+        <div class="cds--select-input__wrapper"><select id="calib-query" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <div class="cds--form-item"><div class="cds--select">
+        <label for="calib-n" class="cds--label">Texts to label</label>
+        <div class="cds--select-input__wrapper"><select id="calib-n" class="cds--select-input cds--select-input--md"><option>20</option><option>50</option><option>100</option></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <button id="calib-draw" class="cds--btn cds--btn--tertiary cds--btn--md" type="button">Draw texts<span data-icon="renew" data-class="cds--btn__icon"></span></button>
+      <button id="calib-fit" class="cds--btn cds--btn--primary cds--btn--md" type="button">Fit map<span data-icon="chart--line" data-class="cds--btn__icon"></span></button>
+    </div>
+    <div class="qtext" id="calib-question"></div>
+    <div class="cols">
+      <div class="col-main"><div id="calib-items" class="list"></div></div>
+      <aside class="col-side" aria-label="Calibration">
+        <h3>Reliability: predicted against observed</h3>
+        <div id="calib-rel"></div>
+        <div id="calib-effect"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 3. Who decides? -->
+  <section id="panel-who" class="panel" aria-label="Who decides?">
+    <div class="panel-head">
+      <h1>Who decides?</h1>
+      <p>Decision models and LLMs ranked by answer error, each calibrated with 200 labels. Change the labels and the reference, and watch the ranking move.</p>
+    </div>
+    <div class="toolbar">
+      <div class="cds--form-item"><div class="cds--select">
+        <label for="who-labels" class="cds--label">Calibrate on</label>
+        <div class="cds--select-input__wrapper"><select id="who-labels" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <div class="cds--form-item"><div class="cds--select">
+        <label for="who-ref" class="cds--label">Score against</label>
+        <div class="cds--select-input__wrapper"><select id="who-ref" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <span id="who-note" class="helper"></span>
+    </div>
+    <div class="cols">
+      <div class="col-main">
+        <div id="who-callout"></div>
+        <div id="who-table" class="table-wrap"></div>
+      </div>
+      <aside class="col-side" id="game" aria-label="Who is right?">
+        <h3>Who is right?</h3>
+        <div id="game-body"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 4. Label where it matters -->
+  <section id="panel-plan" class="panel" aria-label="Label where it matters">
+    <div class="panel-head">
+      <h1>Label where it matters</h1>
+      <p>The planner asks for the label that most reduces the answer's expected error. Compare it with labeling the decisions closest to 0.5.</p>
+    </div>
+    <div class="toolbar">
+      <div class="cds--form-item grow"><div class="cds--select">
+        <label for="plan-query" class="cds--label">Query</label>
+        <div class="cds--select-input__wrapper"><select id="plan-query" class="cds--select-input cds--select-input--md"></select><span data-icon="chevron--down" data-class="cds--select__arrow"></span></div>
+      </div></div>
+      <div class="cds--form-item">
+        <label for="plan-budget" class="cds--label">Label budget</label>
+        <div class="cds--text-input__field-wrapper"><input id="plan-budget" class="cds--text-input cds--text-input--md" type="number" value="40" min="5" max="200" step="5" style="width:7rem"></div>
+      </div>
+      <button id="plan-start" class="cds--btn cds--btn--primary cds--btn--md" type="button">Plan labels<span data-icon="play--filled--alt" data-class="cds--btn__icon"></span></button>
+    </div>
+    <div class="cols">
+      <div class="col-main">
+        <div id="plan-next" class="tile"></div>
+        <div id="plan-uncertain" class="tile hidden"></div>
+      </div>
+      <aside class="col-side" aria-label="Errors as labels arrive">
+        <h3>Answer errors as labels arrive</h3>
+        <div id="plan-chart"></div>
+        <div id="plan-summary"></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="status" id="status"></footer>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="caption" class="caption hidden"><div class="caption-inner"><span class="caption-step"></span><span class="caption-text"></span></div></div>
+
+<div class="cds--modal" id="modal" role="presentation">
+  <div class="cds--modal-container cds--modal-container--md" role="dialog" aria-modal="true" aria-labelledby="modal-heading" tabindex="-1">
+    <div class="cds--modal-header">
+      <h2 class="cds--modal-header__label" id="modal-label"></h2>
+      <h3 class="cds--modal-header__heading" id="modal-heading"></h3>
+      <div class="cds--modal-close-button"><button class="cds--modal-close" type="button" aria-label="Close" id="modal-close"><span data-icon="close" data-size="20" data-class="cds--modal-close__icon"></span></button></div>
+    </div>
+    <div class="cds--modal-content" id="modal-body"></div>
+    <div class="cds--modal-footer cds--btn-set"><button class="cds--btn cds--btn--primary" type="button" id="modal-ok">Close</button></div>
+  </div>
+</div>
+<script type="module" src="/static/app.js"></script>
+</body>
+</html>

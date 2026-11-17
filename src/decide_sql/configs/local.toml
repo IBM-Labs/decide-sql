@@ -1,0 +1,7 @@
+# A decider that runs on a laptop: `decide-sql serve` (a zero-shot NLI cross-encoder behind /v1/systemone).
+[deciders.nli-deberta]
+url = "http://127.0.0.1:8400"
+model = "nli-deberta"
+batch = true
+chunk = 16
+concurrency = 1

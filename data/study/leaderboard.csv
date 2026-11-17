@@ -1,0 +1,325 @@
+domain,config,labels,score,draws,decider,family,err,lo,hi
+movies,gold,gold,gold,25,elephant-1,decision model,0.17528,0.15163,0.21577
+movies,gold,gold,gold,25,gemini-2.5-flash,frontier LLM,0.22464,0.19256,0.27256
+movies,gold,gold,gold,25,gemini-2.5-flash-token,frontier LLM logprob,0.15490,0.13267,0.18947
+movies,gold,gold,gold,25,gpt-4.1,frontier LLM,0.14427,0.12261,0.17815
+movies,gold,gold,gold,25,gpt-4.1-token,frontier LLM logprob,0.16504,0.14144,0.20232
+movies,gold,gold,gold,25,gpt-oss-120b,LLM,0.20544,0.17874,0.24546
+movies,gold,gold,gold,25,gpt-oss-120b-8shot,LLM few-shot,0.20435,0.17489,0.24698
+movies,gold,gold,gold,25,llama-3.1-405b-token,LLM logprob,0.13568,0.11580,0.16637
+movies,gold,gold,gold,25,llama-4-maverick,LLM,0.18910,0.16228,0.23118
+movies,gold,gold,gold,25,llama-4-maverick-8shot,LLM few-shot,0.15419,0.13315,0.18914
+movies,gold,gold,gold,25,mistral-large-3,LLM,0.16194,0.13799,0.19695
+movies,gold,gold,gold,25,mistral-large-3-8shot,LLM few-shot,0.17224,0.14826,0.21217
+movies,gold,gold,gold,25,mistral-large-3-token,LLM logprob,0.17235,0.14882,0.21145
+movies,gold,gold,gold,25,pplx-flash,decision model,0.16236,0.14093,0.19683
+movies,gold,gold,gold,25,pplx-decider,decision model,0.12214,0.10426,0.15054
+movies,gold,gold,text,25,elephant-1,decision model,0.20626,0.18360,0.23710
+movies,gold,gold,text,25,gemini-2.5-flash,frontier LLM,0.16137,0.14430,0.17737
+movies,gold,gold,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.14445,0.12900,0.16105
+movies,gold,gold,text,25,gpt-4.1,frontier LLM,0.16391,0.14701,0.18066
+movies,gold,gold,text,25,gpt-4.1-token,frontier LLM logprob,0.14371,0.12543,0.16160
+movies,gold,gold,text,25,gpt-oss-120b,LLM,0.17067,0.15090,0.19818
+movies,gold,gold,text,25,gpt-oss-120b-8shot,LLM few-shot,0.16141,0.14073,0.19077
+movies,gold,gold,text,25,llama-3.1-405b-token,LLM logprob,0.19892,0.17688,0.22327
+movies,gold,gold,text,25,llama-4-maverick,LLM,0.23734,0.21409,0.26781
+movies,gold,gold,text,25,llama-4-maverick-8shot,LLM few-shot,0.21429,0.19355,0.23807
+movies,gold,gold,text,25,mistral-large-3,LLM,0.22774,0.20509,0.25452
+movies,gold,gold,text,25,mistral-large-3-8shot,LLM few-shot,0.14451,0.12734,0.16467
+movies,gold,gold,text,25,mistral-large-3-token,LLM logprob,0.20393,0.18289,0.22951
+movies,gold,gold,text,25,pplx-flash,decision model,0.23681,0.21066,0.27046
+movies,gold,gold,text,25,pplx-decider,decision model,0.27396,0.24502,0.30885
+movies,text,text,text,25,elephant-1,decision model,0.15921,0.14072,0.18316
+movies,text,text,text,25,gemini-2.5-flash,frontier LLM,0.15732,0.13966,0.17405
+movies,text,text,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.14080,0.12562,0.15955
+movies,text,text,text,25,gpt-4.1,frontier LLM,0.12698,0.11281,0.14128
+movies,text,text,text,25,gpt-4.1-token,frontier LLM logprob,0.13185,0.11657,0.14776
+movies,text,text,text,25,gpt-oss-120b,LLM,0.17184,0.15252,0.19833
+movies,text,text,text,25,gpt-oss-120b-8shot,LLM few-shot,0.15316,0.13287,0.18263
+movies,text,text,text,25,llama-3.1-405b-token,LLM logprob,0.12558,0.10926,0.14519
+movies,text,text,text,25,llama-4-maverick,LLM,0.20107,0.17726,0.23040
+movies,text,text,text,25,llama-4-maverick-8shot,LLM few-shot,0.16739,0.14981,0.18963
+movies,text,text,text,25,mistral-large-3,LLM,0.15992,0.14150,0.18339
+movies,text,text,text,25,mistral-large-3-8shot,LLM few-shot,0.13357,0.11718,0.15291
+movies,text,text,text,25,mistral-large-3-token,LLM logprob,0.16823,0.14920,0.18923
+movies,text,text,text,25,pplx-flash,decision model,0.14974,0.13137,0.17265
+movies,text,text,text,25,pplx-decider,decision model,0.13262,0.11664,0.15282
+movies,lenient,lenient,lenient,10,elephant-1,decision model,0.19576,0.17065,0.23169
+movies,lenient,lenient,lenient,10,gemini-2.5-flash,frontier LLM,0.21052,0.18397,0.24382
+movies,lenient,lenient,lenient,10,gemini-2.5-flash-token,frontier LLM logprob,0.18184,0.15993,0.20987
+movies,lenient,lenient,lenient,10,gpt-4.1,frontier LLM,0.16527,0.14542,0.19314
+movies,lenient,lenient,lenient,10,gpt-4.1-token,frontier LLM logprob,0.18162,0.15815,0.21420
+movies,lenient,lenient,lenient,10,gpt-oss-120b,LLM,0.19893,0.17488,0.23518
+movies,lenient,lenient,lenient,10,gpt-oss-120b-8shot,LLM few-shot,0.19478,0.17047,0.22844
+movies,lenient,lenient,lenient,10,llama-3.1-405b-token,LLM logprob,0.16892,0.14466,0.19629
+movies,lenient,lenient,lenient,10,llama-4-maverick,LLM,0.16913,0.14678,0.20556
+movies,lenient,lenient,lenient,10,llama-4-maverick-8shot,LLM few-shot,0.18223,0.15630,0.21698
+movies,lenient,lenient,lenient,10,mistral-large-3,LLM,0.17872,0.15274,0.21183
+movies,lenient,lenient,lenient,10,mistral-large-3-8shot,LLM few-shot,0.19674,0.17263,0.23515
+movies,lenient,lenient,lenient,10,mistral-large-3-token,LLM logprob,0.18759,0.16499,0.21610
+movies,lenient,lenient,lenient,10,pplx-flash,decision model,0.18246,0.15748,0.21780
+movies,lenient,lenient,lenient,10,pplx-decider,decision model,0.17564,0.15324,0.20267
+movies,lfo_openai,lfo_openai,lfo_openai,10,elephant-1,decision model,0.16818,0.15249,0.18584
+movies,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash,frontier LLM,0.17021,0.15191,0.18817
+movies,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash-token,frontier LLM logprob,0.14216,0.12652,0.15782
+movies,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1,frontier LLM,0.14621,0.13042,0.16213
+movies,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1-token,frontier LLM logprob,0.13991,0.12262,0.15528
+movies,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b,LLM,0.17984,0.16149,0.20398
+movies,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b-8shot,LLM few-shot,0.16348,0.14530,0.18780
+movies,lfo_openai,lfo_openai,lfo_openai,10,llama-3.1-405b-token,LLM logprob,0.13232,0.11783,0.14730
+movies,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick,LLM,0.21843,0.19085,0.24540
+movies,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick-8shot,LLM few-shot,0.18313,0.16480,0.20432
+movies,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3,LLM,0.16986,0.15380,0.18804
+movies,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3-8shot,LLM few-shot,0.14611,0.13106,0.16183
+movies,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3-token,LLM logprob,0.17222,0.15499,0.18935
+movies,lfo_openai,lfo_openai,lfo_openai,10,pplx-flash,decision model,0.15424,0.13737,0.17359
+movies,lfo_openai,lfo_openai,lfo_openai,10,pplx-decider,decision model,0.13750,0.12182,0.15392
+movies,lfo_google,lfo_google,lfo_google,10,elephant-1,decision model,0.16405,0.14472,0.18806
+movies,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash,frontier LLM,0.16856,0.15044,0.18639
+movies,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash-token,frontier LLM logprob,0.15253,0.13423,0.17382
+movies,lfo_google,lfo_google,lfo_google,10,gpt-4.1,frontier LLM,0.14034,0.12467,0.15538
+movies,lfo_google,lfo_google,lfo_google,10,gpt-4.1-token,frontier LLM logprob,0.14117,0.12282,0.16061
+movies,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b,LLM,0.17847,0.15883,0.20585
+movies,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b-8shot,LLM few-shot,0.16506,0.14388,0.19400
+movies,lfo_google,lfo_google,lfo_google,10,llama-3.1-405b-token,LLM logprob,0.13598,0.11936,0.15602
+movies,lfo_google,lfo_google,lfo_google,10,llama-4-maverick,LLM,0.21113,0.18195,0.24251
+movies,lfo_google,lfo_google,lfo_google,10,llama-4-maverick-8shot,LLM few-shot,0.17913,0.15892,0.20358
+movies,lfo_google,lfo_google,lfo_google,10,mistral-large-3,LLM,0.16748,0.14810,0.19281
+movies,lfo_google,lfo_google,lfo_google,10,mistral-large-3-8shot,LLM few-shot,0.14033,0.12372,0.16017
+movies,lfo_google,lfo_google,lfo_google,10,mistral-large-3-token,LLM logprob,0.17136,0.15272,0.19298
+movies,lfo_google,lfo_google,lfo_google,10,pplx-flash,decision model,0.15524,0.13662,0.17843
+movies,lfo_google,lfo_google,lfo_google,10,pplx-decider,decision model,0.14250,0.12503,0.16294
+vehicles,gold,gold,gold,25,elephant-1,decision model,0.43329,0.38833,0.47491
+vehicles,gold,gold,gold,25,gemini-2.5-flash,frontier LLM,0.48671,0.42256,0.55050
+vehicles,gold,gold,gold,25,gemini-2.5-flash-token,frontier LLM logprob,0.46346,0.41430,0.50958
+vehicles,gold,gold,gold,25,gpt-4.1,frontier LLM,0.48683,0.42142,0.54409
+vehicles,gold,gold,gold,25,gpt-4.1-token,frontier LLM logprob,0.49779,0.43466,0.55483
+vehicles,gold,gold,gold,25,gpt-oss-120b,LLM,0.45660,0.41377,0.49704
+vehicles,gold,gold,gold,25,gpt-oss-120b-8shot,LLM few-shot,0.49912,0.43563,0.55629
+vehicles,gold,gold,gold,25,llama-3.1-405b-token,LLM logprob,0.43619,0.38741,0.48184
+vehicles,gold,gold,gold,25,llama-4-maverick,LLM,0.52345,0.48465,0.56474
+vehicles,gold,gold,gold,25,llama-4-maverick-8shot,LLM few-shot,0.53882,0.49985,0.58442
+vehicles,gold,gold,gold,25,mistral-large-3,LLM,0.52372,0.48317,0.56639
+vehicles,gold,gold,gold,25,mistral-large-3-8shot,LLM few-shot,0.49258,0.44883,0.53626
+vehicles,gold,gold,gold,25,mistral-large-3-token,LLM logprob,0.47042,0.42319,0.51589
+vehicles,gold,gold,gold,25,pplx-flash,decision model,0.42617,0.38725,0.46477
+vehicles,gold,gold,gold,25,pplx-decider,decision model,0.41219,0.36677,0.45536
+vehicles,gold,gold,text,25,elephant-1,decision model,0.15356,0.13362,0.18706
+vehicles,gold,gold,text,25,gemini-2.5-flash,frontier LLM,0.12190,0.10418,0.15431
+vehicles,gold,gold,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.18447,0.15873,0.23242
+vehicles,gold,gold,text,25,gpt-4.1,frontier LLM,0.09758,0.07878,0.12120
+vehicles,gold,gold,text,25,gpt-4.1-token,frontier LLM logprob,0.11683,0.09663,0.14680
+vehicles,gold,gold,text,25,gpt-oss-120b,LLM,0.14366,0.12587,0.17806
+vehicles,gold,gold,text,25,gpt-oss-120b-8shot,LLM few-shot,0.12461,0.10622,0.15544
+vehicles,gold,gold,text,25,llama-3.1-405b-token,LLM logprob,0.23550,0.19126,0.28499
+vehicles,gold,gold,text,25,llama-4-maverick,LLM,0.44644,0.39798,0.48705
+vehicles,gold,gold,text,25,llama-4-maverick-8shot,LLM few-shot,0.38295,0.34526,0.46339
+vehicles,gold,gold,text,25,mistral-large-3,LLM,0.43035,0.39584,0.46891
+vehicles,gold,gold,text,25,mistral-large-3-8shot,LLM few-shot,0.36173,0.32317,0.40282
+vehicles,gold,gold,text,25,mistral-large-3-token,LLM logprob,0.33784,0.28895,0.38979
+vehicles,gold,gold,text,25,pplx-flash,decision model,0.14096,0.11897,0.17634
+vehicles,gold,gold,text,25,pplx-decider,decision model,0.08392,0.07223,0.10200
+vehicles,text,text,text,25,elephant-1,decision model,0.10631,0.08917,0.13548
+vehicles,text,text,text,25,gemini-2.5-flash,frontier LLM,0.11548,0.09693,0.14951
+vehicles,text,text,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.11558,0.10058,0.14137
+vehicles,text,text,text,25,gpt-4.1,frontier LLM,0.09758,0.07878,0.12120
+vehicles,text,text,text,25,gpt-4.1-token,frontier LLM logprob,0.11683,0.09663,0.14680
+vehicles,text,text,text,25,gpt-oss-120b,LLM,0.13455,0.11292,0.17026
+vehicles,text,text,text,25,gpt-oss-120b-8shot,LLM few-shot,0.12461,0.10622,0.15544
+vehicles,text,text,text,25,llama-3.1-405b-token,LLM logprob,0.10389,0.08886,0.12618
+vehicles,text,text,text,25,llama-4-maverick,LLM,0.29724,0.27156,0.33899
+vehicles,text,text,text,25,llama-4-maverick-8shot,LLM few-shot,0.26253,0.23106,0.32816
+vehicles,text,text,text,25,mistral-large-3,LLM,0.27784,0.25532,0.31448
+vehicles,text,text,text,25,mistral-large-3-8shot,LLM few-shot,0.25765,0.23508,0.28807
+vehicles,text,text,text,25,mistral-large-3-token,LLM logprob,0.18462,0.16085,0.21671
+vehicles,text,text,text,25,pplx-flash,decision model,0.11144,0.09317,0.13962
+vehicles,text,text,text,25,pplx-decider,decision model,0.08392,0.07223,0.10200
+vehicles,lenient,lenient,lenient,10,elephant-1,decision model,0.21685,0.19880,0.24152
+vehicles,lenient,lenient,lenient,10,gemini-2.5-flash,frontier LLM,0.21294,0.19393,0.23693
+vehicles,lenient,lenient,lenient,10,gemini-2.5-flash-token,frontier LLM logprob,0.22184,0.20278,0.24776
+vehicles,lenient,lenient,lenient,10,gpt-4.1,frontier LLM,0.24628,0.22673,0.27084
+vehicles,lenient,lenient,lenient,10,gpt-4.1-token,frontier LLM logprob,0.22400,0.19955,0.25069
+vehicles,lenient,lenient,lenient,10,gpt-oss-120b,LLM,0.20916,0.18923,0.22972
+vehicles,lenient,lenient,lenient,10,gpt-oss-120b-8shot,LLM few-shot,0.19918,0.17893,0.21872
+vehicles,lenient,lenient,lenient,10,llama-3.1-405b-token,LLM logprob,0.17703,0.16122,0.19267
+vehicles,lenient,lenient,lenient,10,llama-4-maverick,LLM,0.23245,0.21160,0.26068
+vehicles,lenient,lenient,lenient,10,llama-4-maverick-8shot,LLM few-shot,0.28395,0.25824,0.32877
+vehicles,lenient,lenient,lenient,10,mistral-large-3,LLM,0.27156,0.24866,0.30730
+vehicles,lenient,lenient,lenient,10,mistral-large-3-8shot,LLM few-shot,0.26859,0.24814,0.30170
+vehicles,lenient,lenient,lenient,10,mistral-large-3-token,LLM logprob,0.24662,0.23187,0.27437
+vehicles,lenient,lenient,lenient,10,pplx-flash,decision model,0.21725,0.19897,0.24098
+vehicles,lenient,lenient,lenient,10,pplx-decider,decision model,0.20021,0.17849,0.22210
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,elephant-1,decision model,0.11015,0.09022,0.14104
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash,frontier LLM,0.12876,0.11075,0.16120
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash-token,frontier LLM logprob,0.12461,0.10807,0.15373
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1,frontier LLM,0.10047,0.08125,0.12527
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1-token,frontier LLM logprob,0.12538,0.10383,0.15683
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b,LLM,0.17127,0.14438,0.21441
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b-8shot,LLM few-shot,0.13230,0.11392,0.16336
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,llama-3.1-405b-token,LLM logprob,0.10034,0.08566,0.12252
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick,LLM,0.32629,0.28705,0.38219
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick-8shot,LLM few-shot,0.26885,0.23401,0.34027
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3,LLM,0.28251,0.25337,0.32516
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3-8shot,LLM few-shot,0.28079,0.24533,0.32825
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3-token,LLM logprob,0.19383,0.17005,0.22766
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,pplx-flash,decision model,0.11106,0.09267,0.14216
+vehicles,lfo_openai,lfo_openai,lfo_openai,10,pplx-decider,decision model,0.09054,0.07776,0.10967
+vehicles,lfo_google,lfo_google,lfo_google,10,elephant-1,decision model,0.10969,0.08955,0.14028
+vehicles,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash,frontier LLM,0.13028,0.11291,0.16053
+vehicles,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash-token,frontier LLM logprob,0.12173,0.10541,0.14969
+vehicles,lfo_google,lfo_google,lfo_google,10,gpt-4.1,frontier LLM,0.10657,0.08602,0.13260
+vehicles,lfo_google,lfo_google,lfo_google,10,gpt-4.1-token,frontier LLM logprob,0.12693,0.10525,0.15728
+vehicles,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b,LLM,0.15346,0.13511,0.18828
+vehicles,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b-8shot,LLM few-shot,0.13167,0.11304,0.16227
+vehicles,lfo_google,lfo_google,lfo_google,10,llama-3.1-405b-token,LLM logprob,0.10293,0.08790,0.12378
+vehicles,lfo_google,lfo_google,lfo_google,10,llama-4-maverick,LLM,0.32581,0.28582,0.38095
+vehicles,lfo_google,lfo_google,lfo_google,10,llama-4-maverick-8shot,LLM few-shot,0.27021,0.23507,0.33994
+vehicles,lfo_google,lfo_google,lfo_google,10,mistral-large-3,LLM,0.28080,0.25467,0.31921
+vehicles,lfo_google,lfo_google,lfo_google,10,mistral-large-3-8shot,LLM few-shot,0.28621,0.24961,0.33338
+vehicles,lfo_google,lfo_google,lfo_google,10,mistral-large-3-token,LLM logprob,0.19320,0.16802,0.22744
+vehicles,lfo_google,lfo_google,lfo_google,10,pplx-flash,decision model,0.11529,0.09515,0.14748
+vehicles,lfo_google,lfo_google,lfo_google,10,pplx-decider,decision model,0.09202,0.07935,0.10850
+products,gold,gold,gold,25,elephant-1,decision model,0.17258,0.15769,0.20532
+products,gold,gold,gold,25,gemini-2.5-flash,frontier LLM,0.22535,0.20703,0.26093
+products,gold,gold,gold,25,gemini-2.5-flash-token,frontier LLM logprob,0.18277,0.16242,0.21757
+products,gold,gold,gold,25,gpt-4.1,frontier LLM,0.16401,0.14801,0.19531
+products,gold,gold,gold,25,gpt-4.1-token,frontier LLM logprob,0.16580,0.14844,0.19673
+products,gold,gold,gold,25,gpt-oss-120b,LLM,0.17757,0.15384,0.21352
+products,gold,gold,gold,25,gpt-oss-120b-8shot,LLM few-shot,0.18930,0.16629,0.22424
+products,gold,gold,gold,25,llama-3.1-405b-token,LLM logprob,0.17331,0.15007,0.20672
+products,gold,gold,gold,25,llama-4-maverick,LLM,0.20385,0.18123,0.24411
+products,gold,gold,gold,25,llama-4-maverick-8shot,LLM few-shot,0.17389,0.15560,0.21334
+products,gold,gold,gold,25,mistral-large-3,LLM,0.20314,0.17120,0.25388
+products,gold,gold,gold,25,mistral-large-3-8shot,LLM few-shot,0.18546,0.16701,0.21787
+products,gold,gold,gold,25,pplx-flash,decision model,0.17364,0.15719,0.20856
+products,gold,gold,gold,25,pplx-decider,decision model,0.15957,0.14108,0.18898
+products,gold,gold,text,25,elephant-1,decision model,0.10452,0.08944,0.12344
+products,gold,gold,text,25,gemini-2.5-flash,frontier LLM,0.17096,0.15166,0.19842
+products,gold,gold,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.14962,0.12973,0.17354
+products,gold,gold,text,25,gpt-4.1,frontier LLM,0.11295,0.09759,0.13019
+products,gold,gold,text,25,gpt-4.1-token,frontier LLM logprob,0.10909,0.09342,0.13027
+products,gold,gold,text,25,gpt-oss-120b,LLM,0.14548,0.11992,0.17213
+products,gold,gold,text,25,gpt-oss-120b-8shot,LLM few-shot,0.14312,0.12099,0.16858
+products,gold,gold,text,25,llama-3.1-405b-token,LLM logprob,0.13437,0.10650,0.15619
+products,gold,gold,text,25,llama-4-maverick,LLM,0.17219,0.14683,0.20752
+products,gold,gold,text,25,llama-4-maverick-8shot,LLM few-shot,0.15219,0.13041,0.18637
+products,gold,gold,text,25,mistral-large-3,LLM,0.16762,0.13573,0.20751
+products,gold,gold,text,25,mistral-large-3-8shot,LLM few-shot,0.14743,0.12958,0.17785
+products,gold,gold,text,25,pplx-flash,decision model,0.13711,0.12154,0.15906
+products,gold,gold,text,25,pplx-decider,decision model,0.12418,0.10424,0.14815
+products,text,text,text,25,elephant-1,decision model,0.09538,0.08441,0.11204
+products,text,text,text,25,gemini-2.5-flash,frontier LLM,0.17096,0.15166,0.19842
+products,text,text,text,25,gemini-2.5-flash-token,frontier LLM logprob,0.13289,0.11537,0.15480
+products,text,text,text,25,gpt-4.1,frontier LLM,0.11042,0.09560,0.12765
+products,text,text,text,25,gpt-4.1-token,frontier LLM logprob,0.09809,0.08405,0.11596
+products,text,text,text,25,gpt-oss-120b,LLM,0.12040,0.09820,0.14119
+products,text,text,text,25,gpt-oss-120b-8shot,LLM few-shot,0.13033,0.10873,0.15246
+products,text,text,text,25,llama-3.1-405b-token,LLM logprob,0.10664,0.08322,0.12647
+products,text,text,text,25,llama-4-maverick,LLM,0.14512,0.12637,0.16817
+products,text,text,text,25,llama-4-maverick-8shot,LLM few-shot,0.13514,0.11830,0.15841
+products,text,text,text,25,mistral-large-3,LLM,0.15244,0.12309,0.19033
+products,text,text,text,25,mistral-large-3-8shot,LLM few-shot,0.13173,0.11578,0.15519
+products,text,text,text,25,pplx-flash,decision model,0.10923,0.09440,0.12751
+products,text,text,text,25,pplx-decider,decision model,0.09631,0.07722,0.11833
+products,lenient,lenient,lenient,10,elephant-1,decision model,0.10145,0.08897,0.12688
+products,lenient,lenient,lenient,10,gemini-2.5-flash,frontier LLM,0.20110,0.18200,0.23293
+products,lenient,lenient,lenient,10,gemini-2.5-flash-token,frontier LLM logprob,0.09272,0.08282,0.11233
+products,lenient,lenient,lenient,10,gpt-4.1,frontier LLM,0.10361,0.08777,0.13838
+products,lenient,lenient,lenient,10,gpt-4.1-token,frontier LLM logprob,0.08478,0.07406,0.10173
+products,lenient,lenient,lenient,10,gpt-oss-120b,LLM,0.08798,0.07574,0.11355
+products,lenient,lenient,lenient,10,gpt-oss-120b-8shot,LLM few-shot,0.09459,0.08143,0.11847
+products,lenient,lenient,lenient,10,llama-3.1-405b-token,LLM logprob,0.06070,0.05243,0.07449
+products,lenient,lenient,lenient,10,llama-4-maverick,LLM,0.09808,0.08600,0.12451
+products,lenient,lenient,lenient,10,llama-4-maverick-8shot,LLM few-shot,0.08977,0.07937,0.10430
+products,lenient,lenient,lenient,10,mistral-large-3,LLM,0.11221,0.10107,0.13486
+products,lenient,lenient,lenient,10,mistral-large-3-8shot,LLM few-shot,0.08834,0.07887,0.10668
+products,lenient,lenient,lenient,10,pplx-flash,decision model,0.09384,0.08211,0.11557
+products,lenient,lenient,lenient,10,pplx-decider,decision model,0.05965,0.05292,0.07108
+products,lfo_openai,lfo_openai,lfo_openai,10,elephant-1,decision model,0.09722,0.08627,0.11522
+products,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash,frontier LLM,0.17212,0.15235,0.20008
+products,lfo_openai,lfo_openai,lfo_openai,10,gemini-2.5-flash-token,frontier LLM logprob,0.12945,0.11177,0.15329
+products,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1,frontier LLM,0.11545,0.09813,0.13365
+products,lfo_openai,lfo_openai,lfo_openai,10,gpt-4.1-token,frontier LLM logprob,0.10205,0.08651,0.12166
+products,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b,LLM,0.12725,0.10650,0.14840
+products,lfo_openai,lfo_openai,lfo_openai,10,gpt-oss-120b-8shot,LLM few-shot,0.14030,0.11834,0.16439
+products,lfo_openai,lfo_openai,lfo_openai,10,llama-3.1-405b-token,LLM logprob,0.10799,0.08573,0.12763
+products,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick,LLM,0.14737,0.12845,0.16964
+products,lfo_openai,lfo_openai,lfo_openai,10,llama-4-maverick-8shot,LLM few-shot,0.13690,0.12222,0.15842
+products,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3,LLM,0.16088,0.12628,0.20485
+products,lfo_openai,lfo_openai,lfo_openai,10,mistral-large-3-8shot,LLM few-shot,0.13062,0.11405,0.15643
+products,lfo_openai,lfo_openai,lfo_openai,10,pplx-flash,decision model,0.11672,0.10197,0.13685
+products,lfo_openai,lfo_openai,lfo_openai,10,pplx-decider,decision model,0.10304,0.08403,0.12728
+products,lfo_google,lfo_google,lfo_google,10,elephant-1,decision model,0.09421,0.08413,0.11161
+products,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash,frontier LLM,0.17106,0.15124,0.19890
+products,lfo_google,lfo_google,lfo_google,10,gemini-2.5-flash-token,frontier LLM logprob,0.13218,0.11398,0.15527
+products,lfo_google,lfo_google,lfo_google,10,gpt-4.1,frontier LLM,0.11230,0.09822,0.12958
+products,lfo_google,lfo_google,lfo_google,10,gpt-4.1-token,frontier LLM logprob,0.10105,0.08624,0.11968
+products,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b,LLM,0.12241,0.10034,0.14673
+products,lfo_google,lfo_google,lfo_google,10,gpt-oss-120b-8shot,LLM few-shot,0.13240,0.11143,0.15489
+products,lfo_google,lfo_google,lfo_google,10,llama-3.1-405b-token,LLM logprob,0.10739,0.08555,0.12683
+products,lfo_google,lfo_google,lfo_google,10,llama-4-maverick,LLM,0.13869,0.12098,0.16090
+products,lfo_google,lfo_google,lfo_google,10,llama-4-maverick-8shot,LLM few-shot,0.13271,0.11717,0.15395
+products,lfo_google,lfo_google,lfo_google,10,mistral-large-3,LLM,0.15973,0.12704,0.20080
+products,lfo_google,lfo_google,lfo_google,10,mistral-large-3-8shot,LLM few-shot,0.13205,0.11573,0.15735
+products,lfo_google,lfo_google,lfo_google,10,pplx-flash,decision model,0.11117,0.09723,0.13119
+products,lfo_google,lfo_google,lfo_google,10,pplx-decider,decision model,0.09645,0.07915,0.11866
+movies,gold,gold,gold,5,gliclass,baseline zero-shot,0.34396,0.30590,0.41368
+movies,gold,gold,gold,5,lr-e5,baseline trained,0.30601,0.26867,0.37085
+movies,gold,gold,gold,5,lr-minilm,baseline trained,0.50501,0.45873,0.56912
+movies,gold,gold,gold,5,lr-qwen3,baseline trained,0.22726,0.20064,0.27461
+movies,gold,gold,gold,5,nli-bart,baseline zero-shot,0.27092,0.24022,0.32056
+movies,gold,gold,gold,5,nli-deberta,baseline zero-shot,0.21585,0.19043,0.25632
+movies,gold,gold,gold,5,setfit-e5,baseline trained,0.27432,0.23912,0.33417
+movies,gold,gold,text,5,gliclass,baseline zero-shot,0.37790,0.35044,0.41188
+movies,gold,gold,text,5,lr-e5,baseline trained,0.40363,0.36716,0.45472
+movies,gold,gold,text,5,lr-minilm,baseline trained,0.57329,0.53044,0.63220
+movies,gold,gold,text,5,lr-qwen3,baseline trained,0.33348,0.29914,0.37345
+movies,gold,gold,text,5,nli-bart,baseline zero-shot,0.27230,0.24281,0.31136
+movies,gold,gold,text,5,nli-deberta,baseline zero-shot,0.30233,0.27121,0.33833
+movies,gold,gold,text,5,setfit-e5,baseline trained,0.34183,0.29583,0.39090
+movies,text,text,text,5,gliclass,baseline zero-shot,0.33636,0.30784,0.37483
+movies,text,text,text,5,lr-e5,baseline trained,0.30432,0.27476,0.34142
+movies,text,text,text,5,lr-minilm,baseline trained,0.47459,0.44237,0.51278
+movies,text,text,text,5,lr-qwen3,baseline trained,0.22808,0.20490,0.25525
+movies,text,text,text,5,nli-bart,baseline zero-shot,0.27230,0.24281,0.31136
+movies,text,text,text,5,nli-deberta,baseline zero-shot,0.21549,0.19288,0.24427
+vehicles,gold,gold,gold,5,gliclass,baseline zero-shot,0.71104,0.67878,0.74597
+vehicles,gold,gold,gold,5,lr-e5,baseline trained,0.63304,0.59962,0.67569
+vehicles,gold,gold,gold,5,lr-minilm,baseline trained,0.66736,0.63780,0.70488
+vehicles,gold,gold,gold,5,lr-qwen3,baseline trained,0.59146,0.55437,0.63973
+vehicles,gold,gold,gold,5,nli-bart,baseline zero-shot,0.61354,0.57035,0.65316
+vehicles,gold,gold,gold,5,nli-deberta,baseline zero-shot,0.53625,0.49021,0.58202
+vehicles,gold,gold,gold,5,setfit-e5,baseline trained,0.58757,0.54603,0.63571
+vehicles,gold,gold,text,5,gliclass,baseline zero-shot,0.68494,0.64342,0.73209
+vehicles,gold,gold,text,5,lr-e5,baseline trained,0.66584,0.63156,0.71054
+vehicles,gold,gold,text,5,lr-minilm,baseline trained,0.70839,0.67374,0.75204
+vehicles,gold,gold,text,5,lr-qwen3,baseline trained,0.61693,0.58416,0.66660
+vehicles,gold,gold,text,5,nli-bart,baseline zero-shot,0.58183,0.53571,0.62750
+vehicles,gold,gold,text,5,nli-deberta,baseline zero-shot,0.41695,0.33423,0.54307
+vehicles,gold,gold,text,5,setfit-e5,baseline trained,0.57975,0.54715,0.62061
+vehicles,text,text,text,5,gliclass,baseline zero-shot,0.61363,0.56857,0.68126
+vehicles,text,text,text,5,lr-e5,baseline trained,0.60164,0.56008,0.66905
+vehicles,text,text,text,5,lr-minilm,baseline trained,0.64266,0.60296,0.69336
+vehicles,text,text,text,5,lr-qwen3,baseline trained,0.56048,0.50873,0.65457
+vehicles,text,text,text,5,nli-bart,baseline zero-shot,0.46765,0.42023,0.53664
+vehicles,text,text,text,5,nli-deberta,baseline zero-shot,0.35567,0.29090,0.43389
+products,gold,gold,gold,5,gliclass,baseline zero-shot,0.43160,0.38690,0.50978
+products,gold,gold,gold,5,lr-e5,baseline trained,0.23076,0.20626,0.27808
+products,gold,gold,gold,5,lr-minilm,baseline trained,0.40263,0.36672,0.47404
+products,gold,gold,gold,5,lr-qwen3,baseline trained,0.18390,0.16643,0.22040
+products,gold,gold,gold,5,nli-bart,baseline zero-shot,0.34853,0.31508,0.40438
+products,gold,gold,gold,5,nli-deberta,baseline zero-shot,0.21295,0.18418,0.25821
+products,gold,gold,gold,5,setfit-e5,baseline trained,0.24573,0.21854,0.29212
+products,gold,gold,text,5,gliclass,baseline zero-shot,0.45194,0.40802,0.53000
+products,gold,gold,text,5,lr-e5,baseline trained,0.21856,0.19264,0.26800
+products,gold,gold,text,5,lr-minilm,baseline trained,0.42151,0.38363,0.49335
+products,gold,gold,text,5,lr-qwen3,baseline trained,0.16486,0.14921,0.19130
+products,gold,gold,text,5,nli-bart,baseline zero-shot,0.35266,0.31967,0.40818
+products,gold,gold,text,5,nli-deberta,baseline zero-shot,0.21476,0.18159,0.26013
+products,gold,gold,text,5,setfit-e5,baseline trained,0.22294,0.19864,0.26523
+products,text,text,text,5,gliclass,baseline zero-shot,0.44341,0.39856,0.52031
+products,text,text,text,5,lr-e5,baseline trained,0.18398,0.16378,0.21734
+products,text,text,text,5,lr-minilm,baseline trained,0.40352,0.37008,0.46710
+products,text,text,text,5,lr-qwen3,baseline trained,0.14096,0.12283,0.16969
+products,text,text,text,5,nli-bart,baseline zero-shot,0.33295,0.29960,0.38729
+products,text,text,text,5,nli-deberta,baseline zero-shot,0.21202,0.17920,0.25786

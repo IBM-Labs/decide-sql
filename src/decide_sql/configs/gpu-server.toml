@@ -1,0 +1,15 @@
+# Decision models served by `decide-sql serve --backend pplx|elephant` on your own GPU machine.
+# Replace the host with yours.
+[deciders.pplx-flash]
+url = "http://localhost:8401"
+model = "pplx-decider-flash-v1.2"
+batch = true
+chunk = 8
+concurrency = 2
+
+[deciders.elephant-1]
+url = "http://localhost:8402"
+model = "elephant-1"
+batch = true
+chunk = 8
+concurrency = 2

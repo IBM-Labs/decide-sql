@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use DecideSQL in your work, please cite it as below."
+title: "DecideSQL: Semantic SQL That Knows How Sure It Is"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/decidesql/decide-sql"
+version: 0.1.0
+authors:
+  - given-names: Oktie
+    family-names: Hassanzadeh
+    affiliation: IBM Research
+  - given-names: Long
+    family-names: Vu
+    affiliation: IBM Research
+  - given-names: Dharmashankar
+    family-names: Subramanian
+    affiliation: IBM Research
+preferred-citation:
+  type: report
+  title: "DecideSQL: Probabilistic Semantic Query Processing with Decision Models"
+  authors:
+    - given-names: Oktie
+      family-names: Hassanzadeh
+    - given-names: Long
+      family-names: Vu
+    - given-names: Dharmashankar
+      family-names: Subramanian
+  status: submitted
+  notes: "Under Submission"
+  year: 2026

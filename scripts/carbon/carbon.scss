@@ -1,0 +1,43 @@
+// The subset of IBM's Carbon Design System (v11, @carbon/styles) that the web interface uses.
+// Built into src/decide_sql/demo/static/vendor/carbon.css by scripts/build_carbon.sh; the interface itself has no
+// build step. Fonts (IBM Plex) are vendored next to it and declared in fonts.css, so the interface works offline.
+@use '@carbon/styles/scss/config' with (
+  $prefix: 'cds',
+  $css--font-face: false,
+);
+@use '@carbon/styles/scss/reset';
+@use '@carbon/styles/scss/theme';
+@use '@carbon/styles/scss/themes';
+@use '@carbon/styles/scss/type';
+@use '@carbon/styles/scss/layer';
+@use '@carbon/styles/scss/layout';       // the size tokens of buttons and fields
+@use '@carbon/styles/scss/zone';
+
+@use '@carbon/styles/scss/components/accordion';
+@use '@carbon/styles/scss/components/button';
+@use '@carbon/styles/scss/components/code-snippet';
+@use '@carbon/styles/scss/components/content-switcher';
+@use '@carbon/styles/scss/components/data-table';
+@use '@carbon/styles/scss/components/form';
+@use '@carbon/styles/scss/components/inline-loading';
+@use '@carbon/styles/scss/components/link';
+@use '@carbon/styles/scss/components/list';
+@use '@carbon/styles/scss/components/loading';
+@use '@carbon/styles/scss/components/modal';
+@use '@carbon/styles/scss/components/notification';
+@use '@carbon/styles/scss/components/number-input';
+@use '@carbon/styles/scss/components/popover';
+@use '@carbon/styles/scss/components/progress-bar';
+@use '@carbon/styles/scss/components/select';
+@use '@carbon/styles/scss/components/skeleton-styles';
+@use '@carbon/styles/scss/components/tag';
+@use '@carbon/styles/scss/components/text-input';
+@use '@carbon/styles/scss/components/tile';
+@use '@carbon/styles/scss/components/toggle';
+@use '@carbon/styles/scss/components/tooltip';
+@use '@carbon/styles/scss/components/ui-shell';
+
+// the page itself: light gray (g10), with the header in g100 (set by class in index.html)
+:root {
+  @include theme.theme(themes.$g10);
+}

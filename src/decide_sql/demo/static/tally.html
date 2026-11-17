@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally · DecideSQL</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/vendor/carbon.css">
+<link rel="stylesheet" href="/static/app.css">
+<style>
+  body { display: grid; place-items: center; overflow: auto; }
+  .wrap { width: min(72rem, 92vw); display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
+  h1 { font-size: 3.5rem; font-weight: 300; margin: 0 0 .5rem; line-height: 1.1; }
+  .lead { color: #c6c6c6; font-size: 1.5rem; font-weight: 300; margin: 0 0 2.5rem; line-height: 1.35; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #393939; }
+  .b { background: #262626; padding: 2rem 1.5rem; }
+  .b b { display: block; font-size: 5rem; font-weight: 300; line-height: 1; margin-bottom: .75rem; font-variant-numeric: tabular-nums; }
+  .b span { color: #c6c6c6; font-size: 1.125rem; }
+  .b.t b { color: #be95ff; } .b.u b { color: #f1c21b; }
+  .qr { background: #fff; padding: 1rem; text-align: center; color: #161616; }
+  .qr svg { display: block; width: 15rem; height: 15rem; }
+  .qr p { margin: .75rem 0 0; font-size: 1rem; }
+  .qr code { font-size: .875rem; }
+  .hint { color: #a8a8a8; font-size: 1rem; max-width: 18rem; line-height: 1.4; }
+  .hint code { color: #f4f4f4; }
+</style>
+</head>
+<body class="cds--g100">
+<div class="wrap">
+  <div>
+    <h1>Who is right?</h1>
+    <p class="lead">On texts where the data's own label and the readers of the text disagree, voters sided with…</p>
+    <div class="grid">
+      <div class="b t"><b id="t">0</b><span>what the text says</span></div>
+      <div class="b d"><b id="d">0</b><span>the data's own label</span></div>
+      <div class="b u"><b id="u">0</b><span>could not tell</span></div>
+    </div>
+  </div>
+  <div id="side"></div>
+</div>
+<script type="module">
+import qrcode from "/static/vendor/qrcode.mjs";
+let shown;
+function side(url) {
+  if (url === shown) return;
+  shown = url;
+  const el = document.getElementById("side");
+  if (!url) {
+    el.innerHTML = `<p class="hint">Vote on a phone at <code>/vote</code>. For phones on this network, start the demo with <code>--host 0.0.0.0</code>, and a QR code appears here.</p>`;
+    return;
+  }
+  const qr = qrcode(0, "M");
+  qr.addData(url);
+  qr.make();
+  el.innerHTML = `<div class="qr">${qr.createSvgTag({ cellSize: 6, margin: 0, scalable: true })}<p>Vote on your phone</p><code>${url}</code></div>`;
+}
+async function tick() {
+  try {
+    const r = await (await fetch("/api/game/tally")).json();
+    document.getElementById("t").textContent = r.with_text;
+    document.getElementById("d").textContent = r.with_data;
+    document.getElementById("u").textContent = r.cant_tell;
+    side(r.vote_url);
+  } catch (e) { /* the server restarts: try again */ }
+}
+tick(); setInterval(tick, 3000);
+</script>
+</body>
+</html>
