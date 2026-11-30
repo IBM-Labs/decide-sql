@@ -209,4 +209,4 @@ If you use DecideSQL in your work, please cite the technical report that describ
 ```
 
 DecideBench and the experiments behind the recorded decisions are described in Hassanzadeh, Vu and Subramanian,
-*Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models* (under submission, 2027).
+*Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models* (under submission, 2026).
