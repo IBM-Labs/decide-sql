@@ -171,6 +171,7 @@ Movies and Products cannot be redistributed. `decide-sql data fetch all` downloa
 
 ## Documentation
 
+- [Technical report](docs/technical-report.pdf) (PDF): the design of DecideSQL and its evaluation
 - [SQL and Python API](docs/sql.md): the functions, deciders, calibration, `explain()` and the decision store
 - [Deciders](docs/deciders.md): serving models, configuring endpoints, and the `/v1/systemone` API
 - [Datasets](docs/datasets.md): the bundled data, fetching Movies and Products, labels and references
@@ -204,9 +205,11 @@ If you use DecideSQL in your work, please cite the technical report that describ
   author = {Oktie Hassanzadeh and Long Vu and Dharmashankar Subramanian},
   title  = {{DecideSQL}: Probabilistic Semantic Query Processing with Decision Models},
   note   = {Under Submission},
+  url    = {https://github.com/decidesql/decide-sql/blob/main/docs/technical-report.pdf},
   year   = {2026}
 }
 ```
 
 DecideBench and the experiments behind the recorded decisions are described in Hassanzadeh, Vu and Subramanian,
-*Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models* (under submission, 2026).
+*Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models* (under submission, 2026;
+[extended version](https://github.com/decidesql/decide-study/blob/main/docs/paper-extended.pdf)).
