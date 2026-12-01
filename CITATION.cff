@@ -8,13 +8,13 @@ version: 0.1.0
 authors:
   - given-names: Oktie
     family-names: Hassanzadeh
-    affiliation: IBM Research
+    affiliation: IBM
   - given-names: Long
     family-names: Vu
-    affiliation: IBM Research
+    affiliation: IBM
   - given-names: Dharmashankar
     family-names: Subramanian
-    affiliation: IBM Research
+    affiliation: IBM
 preferred-citation:
   type: report
   title: "DecideSQL: Probabilistic Semantic Query Processing with Decision Models"
