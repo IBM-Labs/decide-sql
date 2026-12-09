@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 # The web interface on recorded decisions; no live decider runs inside the container.
 #   docker build -t decide-sql .
 #   docker run -p 127.0.0.1:8765:8765 decide-sql

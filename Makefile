@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 # Common tasks; `make help` lists them.
 # Everything runs in a virtual environment in .venv, created on first use. Variables:
 #   PYTHON  the Python 3.10+ that creates the environment (default python3)

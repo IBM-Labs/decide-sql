@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The decision store: every decision a decider made, keyed by the decider's name, the question and a hash of the text.
 
 A decision the store has, from the same query, a later query or a later session, is read from it instead of asking

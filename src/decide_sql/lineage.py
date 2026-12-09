@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Answers as functions of decisions: DecideBench's query instances, their lineage, and the label planner.
 
 An instance's answers are conjunctions of (possibly negated) ORs of decisions (set queries), or a count, HAVING or

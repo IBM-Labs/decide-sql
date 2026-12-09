@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Source checks and download fallback of `decide-sql data fetch`, on small local files (no network)."""
 
 from __future__ import annotations

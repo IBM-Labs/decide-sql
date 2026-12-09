@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2026
+// SPDX-License-Identifier: Apache-2.0
+
 // The guided tour: plays each view of the interface with a caption (the Tour button, or /?tour=main).
 //   ?tour=main               play it; each step runs for its `secs`
 //   ?tour=main&live=<name>   the live decider of the "your own predicate" step (default pplx-flash, else nli-deberta)

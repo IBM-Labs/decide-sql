@@ -4,6 +4,9 @@ Bug reports, fixes and new features are welcome, but they may not get a response
 [IBM Public Repository Disclosure](README.md#ibm-public-repository-disclosure). For a larger change, consider opening
 an issue first to describe the approach before you spend time on it.
 
+Everyone who takes part in the project follows the [Code of Conduct](CODE_OF_CONDUCT.md). Please report a security
+vulnerability privately, as [SECURITY.md](SECURITY.md) describes, not in an issue.
+
 ## Reporting a bug
 
 Please include what you ran, what you expected and what happened, with the output of `decide-sql --version`, your
@@ -68,6 +71,15 @@ endpoints in a configuration of your own in `$DECIDE_SQL_HOME/configs/`, not in 
 - Keep a pull request to one topic, and describe the change and how you tested it.
 - Make sure `make test lint` passes.
 - Sign off each commit under the [Developer Certificate of Origin](https://developercertificate.org/) with
-  `git commit -s`, which adds a `Signed-off-by: Your Name <you@example.com>` line.
+  `git commit -s`, which adds a `Signed-off-by: Your Name <you@example.com>` line. The DCO bot checks every commit of
+  a pull request.
+- Start each new source file with the copyright and license header that the other files carry, in the file's comment
+  syntax:
 
-By contributing, you agree that your contribution is licensed under the [Apache License 2.0](LICENSE).
+  ```
+  # Copyright IBM Corp. 2026
+  # SPDX-License-Identifier: Apache-2.0
+  ```
+
+The maintainers listed in [MAINTAINERS.md](MAINTAINERS.md) review and merge pull requests. By contributing, you agree
+that your contribution is licensed under the [Apache License 2.0](LICENSE).

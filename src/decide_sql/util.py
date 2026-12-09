@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Small helpers shared by the engine, the demo and the model server."""
 
 from __future__ import annotations

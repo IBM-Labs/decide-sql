@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2026
+// SPDX-License-Identifier: Apache-2.0
+
 // A light SQL highlighter for the editor overlay: keywords, decide(), the answer-probability macros, strings
 // (a predicate the domain does not know is shown as "your own"), numbers and comments.
 

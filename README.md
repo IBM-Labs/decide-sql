@@ -181,11 +181,14 @@ Movies and Products cannot be redistributed. `decide-sql data fetch all` downloa
 ## Contributing
 
 Bug reports and pull requests are welcome, but they may not get a response (see the disclosure below). See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the development setup.
+[CONTRIBUTING.md](CONTRIBUTING.md) for the development setup and how to sign off a commit, and
+[MAINTAINERS.md](MAINTAINERS.md) for the maintainers. The project follows a [Code of Conduct](CODE_OF_CONDUCT.md).
+Please report a security vulnerability privately, as [SECURITY.md](SECURITY.md) describes.
 
 ## License
 
-DecideSQL is licensed under the [Apache License 2.0](LICENSE). [NOTICE](NOTICE) lists the third-party components in
+Copyright IBM Corp. 2026. DecideSQL is licensed under the [Apache License 2.0](LICENSE), and each source file carries
+an SPDX license header. [NOTICE](NOTICE) lists the third-party components in
 this repository and their licenses. The datasets and the model weights keep their own terms; see
 [docs/datasets.md](docs/datasets.md) and [docs/deciders.md](docs/deciders.md).
 

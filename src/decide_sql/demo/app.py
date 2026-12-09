@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The demo's application state and its operations, one group per view:
 
     1. Ask        SQL with decide(); Explain (the decisions a query needs and what they would cost on each decider);

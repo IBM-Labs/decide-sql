@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The demo's view of each domain: how to show an item, how to find an answer's lineage, and the example
 queries of each view."""
 

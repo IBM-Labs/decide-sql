@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2026
+// SPDX-License-Identifier: Apache-2.0
+
 // The subset of IBM's Carbon Design System (v11, @carbon/styles) that the web interface uses.
 // Built into src/decide_sql/demo/static/vendor/carbon.css by scripts/build_carbon.sh; the interface itself has no
 // build step. Fonts (IBM Plex) are vendored next to it and declared in fonts.css, so the interface works offline.

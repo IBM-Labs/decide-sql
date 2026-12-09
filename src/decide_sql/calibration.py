@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Calibration of a decider's probabilities from a few labels: Platt maps, the stratified label draw, ECE.
 
 The Platt map is DecideBench's (scikit-learn's LogisticRegression with C = 1 on logit p, weighted), solved here by

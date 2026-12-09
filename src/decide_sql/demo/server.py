@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The demo's web server: `decide-sql demo`, then open http://localhost:8765.
 
     /            the interface (four views); /?tour=main plays the guided tour

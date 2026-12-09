@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The demo server's API, the decision store and the command line (Vehicles; no model calls, no downloads)."""
 
 from __future__ import annotations

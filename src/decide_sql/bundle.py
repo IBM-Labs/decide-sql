@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Reading the shipped data bundle: questions, deciders, recorded decisions, references, query instances, and the
 DecideBench leaderboard. Everything is cached per process."""
 

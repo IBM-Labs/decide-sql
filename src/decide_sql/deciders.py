@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Deciders: where a decision's probability comes from.
 
 Every decider has a decision store (its recorded and new decisions) and, optionally, a live backend that answers the

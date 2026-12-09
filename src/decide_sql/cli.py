@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The decide-sql command.
 
     decide-sql demo [--live] [--open] [--port 8765]         the web interface (http://localhost:8765)

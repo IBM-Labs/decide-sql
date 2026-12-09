@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """The three domains of DecideBench as DuckDB databases.
 
     decide-sql data build vehicles            # from the shipped bundle (public domain), no download

@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 # Rebuild the vendored Carbon stylesheet and fonts of the web interface (maintainers only; needs Node.js).
 #   scripts/build_carbon.sh
 # Writes src/decide_sql/demo/static/vendor/: carbon.css (the components in scripts/carbon/carbon.scss), the IBM Plex

@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2026
+// SPDX-License-Identifier: Apache-2.0
+
 // The DecideSQL demo interface: four views over one engine, on IBM's Carbon Design System.
 // The guided tour (tour.js) drives it through window.DecideSQL; keep those names stable.
 import { legend, lineChart } from "/static/charts.js";

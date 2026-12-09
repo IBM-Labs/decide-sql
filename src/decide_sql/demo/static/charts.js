@@ -1,3 +1,6 @@
+// Copyright IBM Corp. 2026
+// SPDX-License-Identifier: Apache-2.0
+
 // Small SVG line charts (reliability diagram, threshold curve, label planner) in Carbon's data-visualization style:
 // hairline solid grid, 2px lines, 8px markers with a surface ring, and a crosshair tooltip on hover.
 

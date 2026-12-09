@@ -5,6 +5,12 @@ and the project uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- The community files of IBM's open-source repository template: a code of conduct (Contributor Covenant 3.0), the
+  maintainers, a security policy, and the configuration of the DCO bot and of Mend's dependency scan.
+- A copyright and SPDX license header in each source file.
+
 ## [0.1.0] - 2026-11-30
 
 First public release.

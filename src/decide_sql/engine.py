@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """DecideSQL: semantic SQL on DuckDB whose predicates are answered by decision models.
 
     from decide_sql import DecideSQL

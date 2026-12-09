@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """`decide-sql serve`: a decider behind the /v1/systemone API, on a laptop or on a GPU machine.
 
     decide-sql serve                                   # nli-deberta on this machine (CPU or Apple GPU), port 8400

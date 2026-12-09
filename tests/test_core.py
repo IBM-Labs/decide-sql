@@ -1,3 +1,6 @@
+# Copyright IBM Corp. 2026
+# SPDX-License-Identifier: Apache-2.0
+
 """Fast tests on the shipped bundle (Vehicles; no model calls, no downloads)."""
 
 from __future__ import annotations

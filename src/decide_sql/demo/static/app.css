@@ -1,3 +1,6 @@
+/* Copyright IBM Corp. 2026 */
+/* SPDX-License-Identifier: Apache-2.0 */
+
 /* The DecideSQL web interface, on IBM's Carbon Design System (vendor/carbon.css, g10 theme, g100 header).
    Colors keep one meaning everywhere:
      blue    a decider's probability (and the planner, the calibrated map)
